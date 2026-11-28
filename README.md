@@ -4,12 +4,6 @@ A powerful Laravel package for centralized and consistent date/time formatting a
 
 <!-- saas-laravel:start -->
 
-> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=laravel-datetime-format), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
-
-<!-- saas-laravel:end -->
-
-<!-- saas-laravel:start -->
-
 ## Sponsor
 
 <a href="https://saas-laravel.com/?utm_source=github&utm_medium=readme-banner&utm_campaign=laravel-datetime-format">
